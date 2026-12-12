@@ -35,7 +35,7 @@ public class SockJSBridge implements Handler<RoutingContext> {
 	}
 
 	private Handler<RoutingContext> createDelegate(Vertx vertx) {
-		// permit all adresses; may be unsecure in a real application
+		// permit all addresses; may be unsecure in a real application
 //		final BridgeOptions OPTIONS = new BridgeOptions().addOutboundPermitted(new PermittedOptions()
 //				.setAddressRegex(".*"));
 
